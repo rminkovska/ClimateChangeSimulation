@@ -23,11 +23,17 @@ Core simulation and analysis classes include:
 | **Functional Analysis** | `FunktionaleAnalyse.java` (side-effect-free snapshots, filtering, reduction, decade grouping, longest crisis streak) |
 | **Actions & Generic Containers** | `Action.java`, `LocalAction.java`, `Shadowing.java`, `GreenUmbrella.java`, `UrbanLandscaping.java`, `Set.java`, `Set2.java`, `ESet.java`, `Check.java`, `BackCheck.java` |
 
+*(Depending on the branch or folder, files correspond to individual course assignments.)*
+
+## Getting Started
+
 ### Prerequisites
 
 - **Java Development Kit (JDK)** (uses only standard Java packages; tested with JDK 25 / modern Java supporting `Stream.toList()` and `Map.of()`).
 
+### Compile & Run
 
+Clone the repository, navigate to the directory containing the `.java` files, and run:
 
 ```bash
 javac *.java
